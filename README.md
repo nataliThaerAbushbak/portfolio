@@ -1,6 +1,6 @@
 # Natali T. Abushbak | Portfolio
 
-A responsive, single-page portfolio focused on AI research interests, software engineering, and data systems. The site is built with semantic HTML, inline CSS, and vanilla JavaScript; it has no build step or external runtime dependencies and is compatible with GitHub Pages.
+A responsive, single-page portfolio focused on AI research interests, software engineering, and data systems. The site uses semantic HTML, a single external stylesheet, and vanilla JavaScript; it has no build step or external runtime dependencies and is compatible with GitHub Pages.
 
 ## Sections
 
@@ -33,7 +33,7 @@ The repository is a static site. In the repository's **Settings > Pages**, choos
 
 ## Technology
 
-HTML5, CSS3, vanilla JavaScript, and inline SVG. The project filter works without a framework; the layout includes keyboard focus styles and a skip link. The locally stored profile illustration (`assets/natali-avatar.jpg`) is the public GitHub avatar, with a subtle CSS walk loop that is disabled for reduced-motion preferences.
+HTML5, CSS3, vanilla JavaScript, and inline SVG. All presentation rules live in `assets/site.css`; the project filter works without a framework. The layout includes keyboard focus styles and a skip link. The locally stored profile illustration (`assets/natali-avatar.jpg`) is the public GitHub avatar. Motion is limited to brief interaction feedback, with reduced-motion preferences respected.
 
 ## Contact
 

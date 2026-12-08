@@ -1,65 +1,42 @@
-# Natali | Personal Portfolio
+# Natali T. Abushbak | Portfolio
 
-A responsive personal portfolio showcasing work in artificial intelligence, data analytics, cloud computing, software engineering, and research. The website presents selected academic and independent projects through a futuristic visual identity and an interactive project gallery.
+A responsive, single-page portfolio focused on AI research interests, software engineering, and data systems. The site is built with semantic HTML, inline CSS, and vanilla JavaScript; it has no build step or external runtime dependencies and is compatible with GitHub Pages.
 
-## Features
+## Sections
 
-- Responsive layout for desktop and mobile devices
-- Animated orbital graphics and gradient typography
-- Interactive project filtering by technical domain
-- Project, technical skills, research interests, and contact sections
-- Self-contained implementation with no external dependencies or build step
+- Research interests in agentic AI, trustworthy AI and evaluation, and data and distributed systems
+- Project case studies with documented architecture, methodology, contributions, limitations, and repository links where available
+- Technical notes that link to the related project case studies rather than implying external publications
+- Academic profile, verified social links, and contact information
 
-## Selected Projects
+The page distinguishes ongoing explorations from documented implementations. It does not claim unverified publications, results, or project repositories.
 
-| Project | Focus |
-| --- | --- |
-| [ChangeGuard](https://github.com/nataliThaerAbushbak/ChangeGuard) | Code impact analysis and developer tooling |
-| [ContextGuard](https://github.com/nataliThaerAbushbak/ContextGuard) | Visual acceptance testing with React and TypeScript |
-| Remember Me | Persistent memory for coding agents |
-| RetailFlow Analytics | Distributed retail analytics with Apache Spark and AWS |
-| Java-Lite Compiler | Parsing and semantic analysis with Java and ANTLR |
-| Trustworthy Agentic AI | Research into verifiable agent workflows |
-| DataProof | CSV data quality auditing with Python |
+## Projects
 
-## Technology Stack
+| Project | Focus | Repository |
+| --- | --- | --- |
+| ChangeGuard | Agent-assisted code impact analysis and regression checks | [GitHub](https://github.com/nataliThaerAbushbak/ChangeGuard) |
+| ContextGuard | AI-assisted visual acceptance testing and requirements audits | [GitHub](https://github.com/nataliThaerAbushbak/ContextGuard) |
+| Retail Sales Analytics | Retail data analysis and interactive dashboard | [GitHub](https://github.com/nataliThaerAbushbak/retail-sales-dashboard) |
+| CSV Quality Audit | CSV validation and JSON quality reports | [GitHub](https://github.com/nataliThaerAbushbak/csv-quality-audit) |
+| Remember Me | Persistent memory and retrieval for coding-agent sessions; in progress | Not linked |
+| Java-Lite Compiler | Parsing and semantic analysis | Not linked |
+| Trustworthy Agentic AI | Research exploration in verification and evaluation; in progress | Not linked |
 
-HTML5, CSS3, vanilla JavaScript, and SVG.
+## Run locally
 
-## Run Locally
-
-Clone or download the repository and open `index.html` in a modern web browser. No installation or configuration is required.
+Open `index.html` in a modern browser. No installation or build command is required.
 
 ## Deploy with GitHub Pages
 
-1. Create a public GitHub repository named `portfolio`.
-2. Upload `index.html` and `README.md` to the repository root.
-3. Navigate to **Settings > Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. Once deployment completes, visit the URL shown in the Pages settings.
+The repository is a static site. In the repository's **Settings > Pages**, choose deployment from the `main` branch and the root folder. The website is available at [nataliThaerAbushbak.github.io/portfolio](https://nataliThaerAbushbak.github.io/portfolio/).
 
-The default project website URL is `https://nataliThaerAbushbak.github.io/portfolio/`.
+## Technology
 
-## Repository Structure
+HTML5, CSS3, vanilla JavaScript, and inline SVG. The project filter works without a framework; the layout also respects reduced-motion preferences and includes keyboard focus styles and a skip link.
 
-```text
-portfolio/
-├── index.html    # Website, styling, and interactive functionality
-└── README.md     # Project documentation
-```
-
-## Customization
-
-The website's content, styles, and scripts are contained in `index.html`. Add further public project links to the relevant sections when available. Replace or update project descriptions as work progresses.
-
-## Author
-
-**[Natali T. Abushbak](https://www.linkedin.com/in/natali-t-abushbak)** — Computer Science student with interests in AI, data analytics, cloud computing, and trustworthy software systems.
+## Contact
 
 - [GitHub](https://github.com/nataliThaerAbushbak)
 - [LinkedIn](https://www.linkedin.com/in/natali-t-abushbak)
 - [Email](mailto:natali2abushbak@gmail.com)
-
----
-Personal portfolio website.

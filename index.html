@@ -1103,8 +1103,71 @@
     }
 
     .system-figure {
-      max-width: 430px;
-      opacity: .82;
+      display: flex;
+      max-width: 330px;
+      aspect-ratio: auto;
+      flex-direction: column;
+      align-self: center;
+      gap: 0;
+      margin: 0;
+      border: 1px solid #5b5c55;
+      opacity: 1;
+    }
+
+    .portrait-stage {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #171916;
+    }
+
+    .portrait-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      animation: portrait-stroll 2s steps(4, end) infinite;
+      transform-origin: center 80%;
+    }
+
+    .portrait-caption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 12px;
+      border-top: 1px solid #5b5c55;
+      padding: 10px 12px;
+      color: #cbc9c1;
+      font: 9px/1.5 var(--mono);
+    }
+
+    .portrait-caption .meta-label {
+      color: var(--lime);
+      font-size: 9px;
+    }
+
+    @keyframes portrait-stroll {
+      0% {
+        transform: translate3d(-12px, 0, 0) rotate(-.7deg);
+      }
+
+      25% {
+        transform: translate3d(-5px, -3px, 0) rotate(.3deg);
+      }
+
+      50% {
+        transform: translate3d(8px, 0, 0) rotate(.7deg);
+      }
+
+      75% {
+        transform: translate3d(1px, -3px, 0) rotate(-.3deg);
+      }
+
+      100% {
+        transform: translate3d(-12px, 0, 0) rotate(-.7deg);
+      }
     }
 
     .section {
@@ -1361,7 +1424,8 @@
       }
 
       .system-figure {
-        width: min(100%, 360px);
+        width: min(100%, 330px);
+        margin: 0;
         justify-self: center;
       }
 
@@ -1405,6 +1469,12 @@
         padding-block: 26px;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      .portrait-image {
+        animation: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1446,51 +1516,21 @@
           </div>
         </div>
 
-        <div class="system-figure" role="img" aria-label="Illustration of an AI research system connecting agents, evaluation, and data">
-          <svg viewBox="0 0 500 500" aria-hidden="true">
-            <defs>
-              <radialGradient id="core" cx="35%" cy="28%" r="75%">
-                <stop offset="0" stop-color="#e7f7a1" stop-opacity=".85"/>
-                <stop offset=".45" stop-color="#8ba35b" stop-opacity=".55"/>
-                <stop offset="1" stop-color="#182019" stop-opacity=".1"/>
-              </radialGradient>
-              <linearGradient id="link" x1="0" x2="1">
-                <stop stop-color="#d8f16a" stop-opacity=".15"/>
-                <stop offset=".5" stop-color="#d8f16a" stop-opacity=".8"/>
-                <stop offset="1" stop-color="#9fb6ff" stop-opacity=".4"/>
-              </linearGradient>
-              <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
-                <feGaussianBlur stdDeviation="13"/>
-              </filter>
-            </defs>
-            <g fill="none" stroke="#d4e4cb" stroke-opacity=".14">
-              <circle cx="250" cy="250" r="205" stroke-dasharray="2 8"/>
-              <circle cx="250" cy="250" r="154"/>
-              <circle cx="250" cy="250" r="95" stroke-dasharray="3 7"/>
-              <path d="M25 250h450M250 25v450M91 91l318 318M91 409 409 91"/>
-            </g>
-            <circle cx="250" cy="250" r="100" fill="#d8f16a" fill-opacity=".09" filter="url(#soft-glow)"/>
-            <g fill="none" stroke="url(#link)" stroke-width="1.2">
-              <ellipse cx="250" cy="250" rx="202" ry="78" transform="rotate(-32 250 250)"/>
-              <ellipse cx="250" cy="250" rx="185" ry="60" transform="rotate(54 250 250)" stroke-dasharray="4 7"/>
-              <path d="M115 154 215 214M380 170 291 220M343 367 286 286"/>
-            </g>
-            <circle cx="250" cy="250" r="69" fill="url(#core)" stroke="#d8f16a" stroke-opacity=".65"/>
-            <circle cx="250" cy="250" r="41" fill="#151a16" stroke="#d8f16a" stroke-opacity=".42"/>
-            <path d="M232 254h36M250 236v36M237 241l26 26M263 241l-26 26" stroke="#d8f16a" stroke-opacity=".75" stroke-width="1"/>
-            <g fill="#d8f16a">
-              <circle cx="115" cy="154" r="4"/>
-              <circle cx="380" cy="170" r="4"/>
-              <circle cx="343" cy="367" r="4"/>
-              <circle cx="113" cy="346" r="2"/>
-              <circle cx="409" cy="296" r="2"/>
-            </g>
-          </svg>
-          <div class="figure-label one"><b>01 / AGENTS</b>Plan · act · reflect</div>
-          <div class="figure-label two"><b>02 / EVALUATION</b>Evidence · verification</div>
-          <div class="figure-label three"><b>03 / SYSTEMS</b>Data · engineering</div>
-          <div class="figure-caption">RESEARCH SYSTEMS / FIG. 01</div>
-        </div>
+        <figure class="system-figure portrait-card">
+          <div class="portrait-stage">
+            <img
+              class="portrait-image"
+              src="assets/natali-avatar.jpg"
+              alt="Pixel-art avatar showing a girl in a cream dress with glowing butterflies."
+              width="460"
+              height="460"
+            >
+          </div>
+          <figcaption class="portrait-caption">
+            <span class="meta-label">PROFILE AVATAR / NATALI</span>
+            <span>Surrey, BC · AI, systems &amp; data</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 

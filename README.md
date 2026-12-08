@@ -33,7 +33,7 @@ The repository is a static site. In the repository's **Settings > Pages**, choos
 
 ## Technology
 
-HTML5, CSS3, vanilla JavaScript, and inline SVG. The project filter works without a framework; the layout also respects reduced-motion preferences and includes keyboard focus styles and a skip link.
+HTML5, CSS3, vanilla JavaScript, and inline SVG. The project filter works without a framework; the layout includes keyboard focus styles and a skip link. The locally stored profile illustration (`assets/natali-avatar.jpg`) is the public GitHub avatar, with a subtle CSS walk loop that is disabled for reduced-motion preferences.
 
 ## Contact
 

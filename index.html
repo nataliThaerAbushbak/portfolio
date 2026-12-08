@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Natali T. Abushbak is a computer science student exploring reliable AI, agent evaluation, data systems, and software engineering.">
-  <meta name="theme-color" content="#111312">
+  <meta name="theme-color" content="#132a3d">
   <meta property="og:title" content="Natali T. Abushbak | AI, systems, and research">
   <meta property="og:description" content="Projects and research interests in reliable AI, agent evaluation, data systems, and software engineering.">
   <meta property="og:type" content="website">
@@ -814,12 +814,6 @@
       text-decoration: underline;
     }
 
-    @keyframes turn {
-      to {
-        transform: rotate(360deg);
-      }
-    }
-
     @media (max-width: 820px) {
       .wrap {
         width: min(100% - 42px, var(--max));
@@ -1127,8 +1121,6 @@
       height: 100%;
       object-fit: cover;
       object-position: center 45%;
-      animation: portrait-stroll 2s steps(4, end) infinite;
-      transform-origin: center 80%;
     }
 
     .portrait-caption {
@@ -1146,28 +1138,6 @@
     .portrait-caption .meta-label {
       color: var(--lime);
       font-size: 9px;
-    }
-
-    @keyframes portrait-stroll {
-      0% {
-        transform: translate3d(-12px, 0, 0) rotate(-.7deg);
-      }
-
-      25% {
-        transform: translate3d(-5px, -3px, 0) rotate(.3deg);
-      }
-
-      50% {
-        transform: translate3d(8px, 0, 0) rotate(.7deg);
-      }
-
-      75% {
-        transform: translate3d(1px, -3px, 0) rotate(-.3deg);
-      }
-
-      100% {
-        transform: translate3d(-12px, 0, 0) rotate(-.7deg);
-      }
     }
 
     .section {
@@ -1476,6 +1446,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
